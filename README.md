@@ -11,6 +11,7 @@ That is my leetcode journey
 | [0036-valid-sudoku](https://github.com/JatinThakur-797/Leetcode/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/JatinThakur-797/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/JatinThakur-797/Leetcode/tree/master/0049-group-anagrams) |
+| [0054-spiral-matrix](https://github.com/JatinThakur-797/Leetcode/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/JatinThakur-797/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/0090-subsets-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/JatinThakur-797/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -387,6 +388,7 @@ That is my leetcode journey
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/JatinThakur-797/Leetcode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/JatinThakur-797/Leetcode/tree/master/0067-add-binary) |
 | [0844-backspace-string-compare](https://github.com/JatinThakur-797/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1441-build-an-array-with-stack-operations](https://github.com/JatinThakur-797/Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
@@ -414,6 +416,7 @@ That is my leetcode journey
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/JatinThakur-797/Leetcode/tree/master/0036-valid-sudoku) |
+| [0054-spiral-matrix](https://github.com/JatinThakur-797/Leetcode/tree/master/0054-spiral-matrix) |
 | [0304-range-sum-query-2d-immutable](https://github.com/JatinThakur-797/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0861-score-after-flipping-matrix](https://github.com/JatinThakur-797/Leetcode/tree/master/0861-score-after-flipping-matrix) |
 | [1301-number-of-paths-with-max-score](https://github.com/JatinThakur-797/Leetcode/tree/master/1301-number-of-paths-with-max-score) |
