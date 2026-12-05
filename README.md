@@ -500,6 +500,7 @@ That is my leetcode journey
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/JatinThakur-797/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/JatinThakur-797/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0127-word-ladder](https://github.com/JatinThakur-797/Leetcode/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/JatinThakur-797/Leetcode/tree/master/0279-perfect-squares) |
@@ -563,6 +564,7 @@ That is my leetcode journey
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/JatinThakur-797/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/JatinThakur-797/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/JatinThakur-797/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/JatinThakur-797/Leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/JatinThakur-797/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -572,6 +574,7 @@ That is my leetcode journey
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/JatinThakur-797/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/JatinThakur-797/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/JatinThakur-797/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/JatinThakur-797/Leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/JatinThakur-797/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -630,6 +633,7 @@ That is my leetcode journey
 ## Depth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/JatinThakur-797/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
