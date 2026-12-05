@@ -49,6 +49,7 @@ That is my leetcode journey
 | [0881-boats-to-save-people](https://github.com/JatinThakur-797/Leetcode/tree/master/0881-boats-to-save-people) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/JatinThakur-797/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/JatinThakur-797/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/JatinThakur-797/Leetcode/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JatinThakur-797/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1288-remove-covered-intervals](https://github.com/JatinThakur-797/Leetcode/tree/master/1288-remove-covered-intervals) |
@@ -430,6 +431,7 @@ That is my leetcode journey
 | [0304-range-sum-query-2d-immutable](https://github.com/JatinThakur-797/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
 | [0861-score-after-flipping-matrix](https://github.com/JatinThakur-797/Leetcode/tree/master/0861-score-after-flipping-matrix) |
+| [0994-rotting-oranges](https://github.com/JatinThakur-797/Leetcode/tree/master/0994-rotting-oranges) |
 | [1301-number-of-paths-with-max-score](https://github.com/JatinThakur-797/Leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1314-matrix-block-sum](https://github.com/JatinThakur-797/Leetcode/tree/master/1314-matrix-block-sum) |
 | [2536-increment-submatrices-by-one](https://github.com/JatinThakur-797/Leetcode/tree/master/2536-increment-submatrices-by-one) |
@@ -501,6 +503,7 @@ That is my leetcode journey
 | [0279-perfect-squares](https://github.com/JatinThakur-797/Leetcode/tree/master/0279-perfect-squares) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/JatinThakur-797/Leetcode/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
