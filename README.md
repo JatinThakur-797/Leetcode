@@ -509,6 +509,7 @@ That is my leetcode journey
 | [0127-word-ladder](https://github.com/JatinThakur-797/Leetcode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/JatinThakur-797/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/JatinThakur-797/Leetcode/tree/master/0207-course-schedule) |
 | [0279-perfect-squares](https://github.com/JatinThakur-797/Leetcode/tree/master/0279-perfect-squares) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
@@ -553,6 +554,7 @@ That is my leetcode journey
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/JatinThakur-797/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/JatinThakur-797/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
@@ -638,6 +640,7 @@ That is my leetcode journey
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/JatinThakur-797/Leetcode/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3620-network-recovery-pathways](https://github.com/JatinThakur-797/Leetcode/tree/master/3620-network-recovery-pathways) |
 ## Depth-First Search
@@ -646,6 +649,7 @@ That is my leetcode journey
 | [0111-minimum-depth-of-binary-tree](https://github.com/JatinThakur-797/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0130-surrounded-regions](https://github.com/JatinThakur-797/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/JatinThakur-797/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
@@ -781,6 +785,7 @@ That is my leetcode journey
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/JatinThakur-797/Leetcode/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Search Tree
 |  |
