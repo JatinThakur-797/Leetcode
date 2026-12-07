@@ -513,6 +513,7 @@ That is my leetcode journey
 | [0279-perfect-squares](https://github.com/JatinThakur-797/Leetcode/tree/master/0279-perfect-squares) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/JatinThakur-797/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/JatinThakur-797/Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/1096-brace-expansion-ii) |
@@ -531,6 +532,7 @@ That is my leetcode journey
 | [0130-surrounded-regions](https://github.com/JatinThakur-797/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/JatinThakur-797/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/JatinThakur-797/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -556,6 +558,7 @@ That is my leetcode journey
 | ------- |
 | [0207-course-schedule](https://github.com/JatinThakur-797/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/JatinThakur-797/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/JatinThakur-797/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/JatinThakur-797/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -652,6 +655,7 @@ That is my leetcode journey
 | [0207-course-schedule](https://github.com/JatinThakur-797/Leetcode/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/JatinThakur-797/Leetcode/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -807,4 +811,12 @@ That is my leetcode journey
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/JatinThakur-797/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/JatinThakur-797/Leetcode/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/JatinThakur-797/Leetcode/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
