@@ -51,6 +51,7 @@ That is my leetcode journey
 | [0974-subarray-sums-divisible-by-k](https://github.com/JatinThakur-797/Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/JatinThakur-797/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/JatinThakur-797/Leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/JatinThakur-797/Leetcode/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1288-remove-covered-intervals](https://github.com/JatinThakur-797/Leetcode/tree/master/1288-remove-covered-intervals) |
@@ -437,6 +438,7 @@ That is my leetcode journey
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
 | [0861-score-after-flipping-matrix](https://github.com/JatinThakur-797/Leetcode/tree/master/0861-score-after-flipping-matrix) |
 | [0994-rotting-oranges](https://github.com/JatinThakur-797/Leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1301-number-of-paths-with-max-score](https://github.com/JatinThakur-797/Leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1314-matrix-block-sum](https://github.com/JatinThakur-797/Leetcode/tree/master/1314-matrix-block-sum) |
 | [2536-increment-submatrices-by-one](https://github.com/JatinThakur-797/Leetcode/tree/master/2536-increment-submatrices-by-one) |
@@ -511,6 +513,7 @@ That is my leetcode journey
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/JatinThakur-797/Leetcode/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1096-brace-expansion-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -527,6 +530,7 @@ That is my leetcode journey
 | [0130-surrounded-regions](https://github.com/JatinThakur-797/Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/JatinThakur-797/Leetcode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/JatinThakur-797/Leetcode/tree/master/2685-count-the-number-of-complete-components) |
@@ -644,6 +648,7 @@ That is my leetcode journey
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/JatinThakur-797/Leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/JatinThakur-797/Leetcode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/JatinThakur-797/Leetcode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/JatinThakur-797/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/JatinThakur-797/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/JatinThakur-797/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
