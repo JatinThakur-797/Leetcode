@@ -17,6 +17,7 @@ That is my leetcode journey
 | [0128-longest-consecutive-sequence](https://github.com/JatinThakur-797/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/JatinThakur-797/Leetcode/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/0137-single-number-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/JatinThakur-797/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/JatinThakur-797/Leetcode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/JatinThakur-797/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/JatinThakur-797/Leetcode/tree/master/0200-number-of-islands) |
@@ -211,6 +212,7 @@ That is my leetcode journey
 | [0029-divide-two-integers](https://github.com/JatinThakur-797/Leetcode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/JatinThakur-797/Leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/JatinThakur-797/Leetcode/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/JatinThakur-797/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/JatinThakur-797/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/JatinThakur-797/Leetcode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/JatinThakur-797/Leetcode/tree/master/0279-perfect-squares) |
@@ -675,6 +677,7 @@ That is my leetcode journey
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/JatinThakur-797/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/JatinThakur-797/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0173-binary-search-tree-iterator](https://github.com/JatinThakur-797/Leetcode/tree/master/0173-binary-search-tree-iterator) |
 | [0316-remove-duplicate-letters](https://github.com/JatinThakur-797/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/JatinThakur-797/Leetcode/tree/master/0739-daily-temperatures) |
