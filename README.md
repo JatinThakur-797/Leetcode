@@ -281,6 +281,7 @@ That is my leetcode journey
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/JatinThakur-797/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0268-missing-number](https://github.com/JatinThakur-797/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/JatinThakur-797/Leetcode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/JatinThakur-797/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/JatinThakur-797/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0792-number-of-matching-subsequences](https://github.com/JatinThakur-797/Leetcode/tree/master/0792-number-of-matching-subsequences) |
@@ -923,4 +924,8 @@ That is my leetcode journey
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/JatinThakur-797/Leetcode/tree/master/0802-find-eventual-safe-states) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/JatinThakur-797/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
